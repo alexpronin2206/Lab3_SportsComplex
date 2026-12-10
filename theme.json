@@ -1,0 +1,17 @@
+{
+  "nav": "#122735",
+  "navActive": "#254756",
+  "navText": "#D2E0E5",
+  "bg": "#F1F5F5",
+  "surface": "#FFFFFF",
+  "ink": "#142F3D",
+  "muted": "#496572",
+  "line": "#D2E0E3",
+  "accent": "#007468",
+  "soft": "#E0F2EC",
+  "error": "#AA2C33",
+  "errorBg": "#FBE9EB",
+  "pending": "#8A4800",
+  "pendingBg": "#FFF0D7",
+  "stripe": "#F6F9F9"
+}
