@@ -1,0 +1,9 @@
+{
+  "name": "Спорткомплекс МГТУ — сборка ЛР3",
+  "id": "1452816157234679021",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}
